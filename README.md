@@ -1,5 +1,17 @@
 # Unofficial Python SDK for Unitree Go2
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> I created it in April 2024, when Unitree had not yet published an official Python SDK for the Go2.
+> Since then the official SDKs have grown well beyond it, with more features and support for more
+> robot models. Please use them instead:
+>
+> - **[unitree_sdk2](https://github.com/unitreerobotics/unitree_sdk2)** (C++)
+> - **[unitree_sdk2_python](https://github.com/unitreerobotics/unitree_sdk2_python)** (Python)
+>
+> For control over Wi-Fi without DDS, see **[unitree_webrtc_sdk](https://github.com/legion1581/unitree_webrtc_sdk)**.
+
 This is an unofficial Python SDK designed to interface with the Unitree Go2 robots, supporting various models including AIR, PRO, and EDU. It provides a high-level API for interacting with the robots using CycloneDDS middleware or WebRTC, ensuring broad compatibility and easy integration. Note that WebRTC is not yet implemented.
 
 ### CycloneDDS Driver(Implemented)
